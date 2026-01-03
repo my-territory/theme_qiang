@@ -1,0 +1,1 @@
+<div class="footer"><?php echo get_site_config()['footerCopyright'];?></div>
